@@ -5,7 +5,7 @@
 ## 🚀 Play clarG
 
 ### Latest Version
-[▶ **Play clarG — Latest Version**](https://script.google.com/macros/s/AKfycbzJ90taCodxy3IW-gcaaZsCDqdjyI6hpKR_mioEG2qF7W91Dxlv8m5Dx1vMukP0Q_BA/exec)
+[▶ **Play clarG — Latest Version**](https://script.google.com/macros/s/AKfycbybJLGqDvR0aCb5kOpho5-J1gfQwJakip4BzOV3rLUiSevvrymzVSeYwFWBYQij8SXP/exec)
 
 **Google Apps Script not working or blocked?**  
 Try the Netlify version:
