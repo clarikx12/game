@@ -5,7 +5,7 @@
 ## 🚀 Play clarG
 
 ### Latest Version
-[▶ **Play clarG — Latest Version**](https://script.google.com/macros/s/AKfycbx5OJfYWGQRfgOIlNKramhrg8tllCYSN-X98JFDi1coX9Rsbgyim8fY9VAWrm7ireXe/exec)
+[▶ **Play clarG — Latest Version**](https://script.google.com/macros/s/AKfycbzJ90taCodxy3IW-gcaaZsCDqdjyI6hpKR_mioEG2qF7W91Dxlv8m5Dx1vMukP0Q_BA/exec)
 
 **Google Apps Script not working or blocked?**  
 Try the Netlify version:
@@ -15,7 +15,7 @@ Try the Netlify version:
 (chatrooms dont work on netlify i think im too lazy to fix today ill maybe fix tomorrow)
 
 ### Previous Version
-[▶ Play the Old Version](https://script.google.com/macros/s/AKfycbwFgB3TDu8d72yuUCJxKZ-2ElgdQKprpubMPLrG-e8skeOqxsOB5RmmLAk74ADmnobN/exec)
+[▶ Play the Old Version](https://script.google.com/macros/s/AKfycbx5OJfYWGQRfgOIlNKramhrg8tllCYSN-X98JFDi1coX9Rsbgyim8fY9VAWrm7ireXe/exec)
 
 ---
 
@@ -46,9 +46,9 @@ Join the Discord:
 
 ### 🆕 Newest Version
 
--  Added gemini 3.1 flash lite ai.
--  Added youtube (fyp might be a little funky because its combined from every watch using the token api thingy)
 - 🛠️ Various fixes
+- Added paid benefits
+- Edit your profile
 
 ---
 
