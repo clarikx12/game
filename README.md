@@ -5,7 +5,7 @@
 ## 🚀 Play clarG
 
 ### Latest Version
-[▶ **Play clarG — Latest Version**](https://script.google.com/macros/s/AKfycbybJLGqDvR0aCb5kOpho5-J1gfQwJakip4BzOV3rLUiSevvrymzVSeYwFWBYQij8SXP/exec)
+[▶ **Play clarG — Latest Version**](https://script.google.com/macros/s/AKfycbx6j9v5NbfIzbdF5GoPs8Q18fGpeL5VtGj5oy7lmK4Qy7AZ8mu-UM9t32sIOOXDdc3S/exec)
 
 **Google Apps Script not working or blocked?**  
 Try the Netlify version:
@@ -49,6 +49,7 @@ Join the Discord:
 - 🛠️ Various fixes
 - Added paid benefits
 - Edit your profile
+- Made dms better i think
 
 ---
 
