@@ -2,19 +2,38 @@
 
 <badge color="success">LATEST VERSION</badge>
 
+## 📄 Can't access clarG? USE THE SINGLE FILE!
+
+**If Google Apps Script is blocked or doesn't work on your school computer, use StudyCloud Offline (clarG) instead.**
+
+<text color="success" weight="bold">NO GOOGLE APPS SCRIPT REQUIRED</text>
+
+### How to use it:
+1. **[CLICK HERE TO DOWNLOAD STUDYCLOUD OFFLINE](https://gitlab.com/cesar.mendez20012/html/-/raw/main/StudyCloud_Offline.html)**
+2. Open your Downloads folder.
+3. Double-click `StudyCloud_Offline.html`.
+4. It will open directly in your browser.
+
+**That's it!** No installation or Google Apps Script required.
+
+*Some features may still require an internet connection.*
+
+---
+
 ## 🚀 Play clarG
 
 ### Latest Version
+
 [▶ **Play clarG — Latest Version**](https://script.google.com/macros/s/AKfycbxKYTjhF4CBk5aAGIO6W4CUPgEa8OO-jMVc8YL7PX8LF_6fM6lPlCXQB26AYSXs8b_h/exec)
 
-**Google Apps Script not working or blocked?**  
-Try the Netlify version:
+### Alternative Version
 
 [🌐 **Open clarG on Netlify**](https://clarg.netlify.app/)
 
-(chatrooms dont work on netlify i think im too lazy to fix today ill maybe fix tomorrow)
+*Chatrooms may not work properly on Netlify.*
 
 ### Previous Version
+
 [▶ Play the Old Version](https://script.google.com/macros/s/AKfycbx5OJfYWGQRfgOIlNKramhrg8tllCYSN-X98JFDi1coX9Rsbgyim8fY9VAWrm7ireXe/exec)
 
 ---
@@ -35,10 +54,7 @@ Got a game suggestion?
 Found a bug?  
 Want to talk to other people using clarG?
 
-Join the Discord:
-
-[💜 **Join the clarG Discord Server**](https://discord.gg/AAr7ynwS3T)
-
+[*Join the clarG Discord Server**](https://discord.gg/AAr7ynwS3T)
 
 ---
 
@@ -49,7 +65,7 @@ Join the Discord:
 - 🛠️ Various fixes
 - Added paid benefits
 - Edit your profile
-- Made dms better i think
+- Improved DMs (I think)
 
 ---
 
@@ -59,4 +75,4 @@ play games
 
 ---
 
-JOIN THE DISCORD PLS PLS PLS PLS PLS PLS PLS PLS PLS PLS
+**JOIN THE DISCORD PLS PLS PLS PLS PLS PLS PLS PLS PLS PLS** 
