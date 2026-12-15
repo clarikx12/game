@@ -2,14 +2,14 @@
 
 <badge color="success">LATEST VERSION</badge>
 
-## 📄 Can't access clarG? USE THE SINGLE FILE!
+## 📄 Can't access clarG? USE THE SINGLE FILE
 
 **If Google Apps Script is blocked or doesn't work on your school computer, use StudyCloud Offline (clarG) instead.**
 
 <text color="success" weight="bold">NO GOOGLE APPS SCRIPT REQUIRED</text>
 
 ### How to use it:
-1. **[CLICK HERE TO DOWNLOAD STUDYCLOUD OFFLINE](https://gitlab.com/cesar.mendez20012/html/-/raw/main/StudyCloud_Offline.html)**
+1. **[CLICK HERE TO DOWNLOAD STUDYCLOUD OFFLINE](https://gitlab.com/cesar.mendez20012/html/-/blob/main/StudyCloud_Offline.html)**
 2. Open your Downloads folder.
 3. Double-click `StudyCloud_Offline.html`.
 4. It will open directly in your browser.
