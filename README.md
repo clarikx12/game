@@ -20,6 +20,18 @@
 
 ---
 
+## 🛡️ Using Lightspeed?
+
+Lightspeed may take a moment to block restricted content. To help prevent interruptions while using clarG, **we recommend enabling Cloak before opening any games.**
+
+1. Open clarG using the Google Apps Script link below.
+2. Quickly click the **Cloak button** (the small shield icon).
+3. Once Cloak is enabled, you can start playing!
+
+**💡 Tip:** Enable Cloak as soon as you open clarG, before launching any games. This helps avoid interruptions when games open in a new `about:blank` tab.
+
+---
+
 ## 🚀 Play clarG
 
 ### Latest Version
@@ -54,7 +66,7 @@ Got a game suggestion?
 Found a bug?  
 Want to talk to other people using clarG?
 
-[*Join the clarG Discord Server**](https://discord.gg/AAr7ynwS3T)
+[*Join the clarG Discord Server*](https://discord.gg/AAr7ynwS3T)
 
 ---
 
@@ -75,4 +87,4 @@ play games
 
 ---
 
-**JOIN THE DISCORD PLS PLS PLS PLS PLS PLS PLS PLS PLS PLS** 
+**JOIN THE DISCORD PLS PLS PLS PLS PLS PLS PLS PLS PLS PLS**
