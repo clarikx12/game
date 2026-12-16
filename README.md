@@ -36,7 +36,7 @@ Lightspeed may take a moment to block restricted content. To help prevent interr
 
 ### Latest Version
 
-[▶ **Play clarG — Latest Version**](https://script.google.com/macros/s/AKfycbxKYTjhF4CBk5aAGIO6W4CUPgEa8OO-jMVc8YL7PX8LF_6fM6lPlCXQB26AYSXs8b_h/exec)
+[▶ **Play clarG — Latest Version**](https://script.google.com/macros/s/AKfycbwAOXCr-YIpB8aqsIorBvi8FDdW9HEp9mFOy7dVaCWa1v5mqBDLOkL1c4C7bsy1N2FS/exec)
 
 ### Alternative Version
 
@@ -46,7 +46,7 @@ Lightspeed may take a moment to block restricted content. To help prevent interr
 
 ### Previous Version
 
-[▶ Play the Old Version](https://script.google.com/macros/s/AKfycbx5OJfYWGQRfgOIlNKramhrg8tllCYSN-X98JFDi1coX9Rsbgyim8fY9VAWrm7ireXe/exec)
+[▶ Play the Old Version](https://script.google.com/macros/s/AKfycbxKYTjhF4CBk5aAGIO6W4CUPgEa8OO-jMVc8YL7PX8LF_6fM6lPlCXQB26AYSXs8b_h/exec)
 
 ---
 
@@ -72,12 +72,19 @@ Want to talk to other people using clarG?
 
 ## 📝 Latest Changelog
 
-### 🆕 Newest Version
+### 🆕 Newest Version (Google scripts)
 
 - 🛠️ Various fixes
-- Added paid benefits
-- Edit your profile
-- Improved DMs (I think)
+- 8 bit theme thingy
+- fake studycloud
+- 
+
+
+### 🆕 Newest Version (Single file)
+
+- Removed chatrooms bugs
+- 8bit theme
+- fake studycloud panic thing
 
 ---
 
