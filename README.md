@@ -1,36 +1,6 @@
 # 🎮 clarG
 
-<badge color="success">LATEST VERSION</badge>
-
-## 📄 Can't access clarG? USE THE SINGLE FILE
-
-**If Google Apps Script is blocked or doesn't work on your school computer, use StudyCloud Offline (clarG) instead.**
-
-<text color="success" weight="bold">NO GOOGLE APPS SCRIPT REQUIRED</text>
-
-### How to use it:
-1. **[CLICK HERE TO DOWNLOAD STUDYCLOUD OFFLINE](https://gitlab.com/cesar.mendez20012/html/-/blob/main/StudyCloud_Offline.html)**
-2. Open your Downloads folder.
-3. Double-click `StudyCloud_Offline.html`.
-4. It will open directly in your browser.
-
-**That's it!** No installation or Google Apps Script required.
-
-*Some features may still require an internet connection.*
-
----
-
-## 🛡️ Using Lightspeed?
-
-Lightspeed may take a moment to block restricted content. To help prevent interruptions while using clarG, **we recommend enabling Cloak before opening any games.**
-
-1. Open clarG using the Google Apps Script link below.
-2. Quickly click the **Cloak button** (the small shield icon).
-3. Once Cloak is enabled, you can start playing!
-
-**💡 Tip:** Enable Cloak as soon as you open clarG, before launching any games. This helps avoid interruptions when games open in a new `about:blank` tab.
-
----
+LATEST VERSION
 
 ## 🚀 Play clarG
 
@@ -47,6 +17,48 @@ Lightspeed may take a moment to block restricted content. To help prevent interr
 ### Previous Version
 
 [▶ Play the Old Version](https://script.google.com/macros/s/AKfycbxKYTjhF4CBk5aAGIO6W4CUPgEa8OO-jMVc8YL7PX8LF_6fM6lPlCXQB26AYSXs8b_h/exec)
+
+---
+
+## 📦 ALTERNATIVES
+
+Can't access the main clarG version? Try one of these standalone alternatives.
+
+### 🖥️ HTML Version — Recommended
+
+**StudyCloud Offline (HTML)**
+
+A standalone HTML version of clarG that you can download and open directly in your browser.
+
+**How to use it:**
+
+1. [**DOWNLOAD STUDYCLOUD OFFLINE (HTML)**](https://gitlab.com/cesar.mendez20012/html/-/blob/main/StudyCloud_Offline.html)
+2. Open your Downloads folder.
+3. Find `StudyCloud_Offline.html`.
+4. Double-click the file to open it in your browser.
+
+**No installation or Google Apps Script required.**
+
+### 🖼️ SVG Version — Experimental Alternative
+
+**If HTML files are blocked for you, try the SVG file instead!**
+
+The SVG version embeds the StudyCloud Offline application inside an SVG file.
+
+**How to use it:**
+
+1. [**DOWNLOAD STUDYCLOUD OFFLINE (SVG)**](https://gitlab.com/cesar.mendez20012/html/-/blob/main/StudyCloud_Offline_SVG__Experimental_.svg)
+2. Open your Downloads folder.
+3. Find `StudyCloud_Offline_SVG__Experimental_.svg`.
+4. Try opening it with Google Chrome or Microsoft Edge.
+
+**Important:**
+- This is an experimental format, not a native SVG implementation.
+- Browser support for embedded HTML and iframes varies.
+- Some features may not work correctly.
+- An internet connection may still be required for external resources and online services.
+
+*If the SVG version doesn't work, try the HTML version instead.*
 
 ---
 
@@ -72,25 +84,23 @@ Want to talk to other people using clarG?
 
 ## 📝 Latest Changelog
 
-### 🆕 Newest Version (Google scripts)
+### 🆕 Newest Version (Google Scripts)
 
 - 🛠️ Various fixes
-- 8 bit theme thingy
-- fake studycloud
-- 
+- 8-bit theme improvements
+- Fake StudyCloud
 
+### 🆕 Newest Version (Single File)
 
-### 🆕 Newest Version (Single file)
-
-- Removed chatrooms bugs
-- 8bit theme
-- fake studycloud panic thing
+- Fixed chatroom bugs
+- 8-bit theme
+- Fake StudyCloud panic feature
 
 ---
 
 ## 🎮 About clarG
 
-play games
+Play games.
 
 ---
 
