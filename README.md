@@ -86,15 +86,11 @@ Want to talk to other people using clarG?
 
 ### 🆕 Newest Version (Google Scripts)
 
-- 🛠️ Various fixes
-- 8-bit theme improvements
-- Fake StudyCloud
+- Nothing
 
 ### 🆕 Newest Version (Single File)
 
-- Fixed chatroom bugs
-- 8-bit theme
-- Fake StudyCloud panic feature
+- GUST proxy added (all credits to its creator)
 
 ---
 
